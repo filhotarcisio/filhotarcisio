@@ -1,0 +1,24 @@
+
+{
+  "featured_projects": [
+    {
+      "name": "MilesTracker",
+      "description": "A data-driven platform to collect, organize and analyze airline loyalty program data, comparing the value of miles across different programs.",
+      "category": "Data Engineering & Analytics",
+      "status": "Planned",
+      "technologies": [
+        "Python",
+        "Selenium",
+        "Pandas",
+        "SQL"
+      ],
+      "highlights": [
+        "Automated data collection",
+        "Data transformation and standardization",
+        "Cost-per-1000-miles analysis",
+        "Analytical dashboards"
+      ],
+      "repository": null
+    }
+  ]
+}

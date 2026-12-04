@@ -1,0 +1,53 @@
+
+{
+  "categories": [
+    {
+      "name": "Data Engineering",
+      "technologies": [
+        "Databricks",
+        "PySpark",
+        "SQL",
+        "Python",
+        "Apache Spark"
+      ]
+    },
+    {
+      "name": "SAP Data Ecosystem",
+      "technologies": [
+        "SAP BW",
+        "SAP BW/4HANA",
+        "SAP Datasphere",
+        "ABAP",
+        "SAP Analytics Cloud"
+      ]
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "technologies": [
+        "AWS",
+        "Microsoft Azure",
+        "Docker",
+        "Terraform"
+      ]
+    },
+    {
+      "name": "Data Transformation & Orchestration",
+      "technologies": [
+        "dbt",
+        "Apache Airflow",
+        "ETL",
+        "Data Modeling"
+      ]
+    },
+    {
+      "name": "Development & Collaboration",
+      "technologies": [
+        "Git",
+        "Azure DevOps",
+        "DBeaver",
+        "Jira",
+        "SQL Development"
+      ]
+    }
+  ]
+}

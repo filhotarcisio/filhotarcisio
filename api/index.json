@@ -1,0 +1,12 @@
+{
+  "name": "Tarcisio Filho - Personal API",
+  "version": "1.0.0",
+  "description": "A structured collection of professional, educational and technical information.",
+  "endpoints": {
+    "general": "infos/general.json",
+    "stack": "infos/stack.json",
+    "experience": "infos/experience.json",
+    "education": "infos/education.json",
+    "projects": "infos/projects.json"
+  }
+}

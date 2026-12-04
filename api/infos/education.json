@@ -1,0 +1,51 @@
+{
+  "education": [
+    {
+      "institution": "CESAR School",
+      "program": "Specialization in Data Engineering and Analytics",
+      "level": "Postgraduate",
+      "period": {
+        "start": "2026-09",
+        "end": null
+      },
+      "status": "In progress"
+    },
+    {
+      "institution": "UNINASSAU",
+      "program": "Systems Analysis and Development",
+      "level": "Technology Degree",
+      "period": {
+        "start": "2023",
+        "end": "2025"
+      },
+      "status": "Completed"
+    },
+    {
+      "institution": "ETE Maximiano Accioly Campos",
+      "program": "Computer Networks",
+      "level": "Technical Education",
+      "period": {
+        "start": "2017",
+        "end": "2019"
+      },
+      "status": "Completed"
+    },
+    {
+      "institution": "Federal Rural University of Pernambuco (UFRPE)",
+      "program": "Computer Science",
+      "level": "Undergraduate Studies",
+      "period": {
+        "start": "2020",
+        "end": "2023"
+      },
+      "status": "Interrupted"
+    }
+  ],
+  "additional_training": [
+    {
+      "name": "SAP Data & AI Academy",
+      "period": "2025-06",
+      "status": "Completed"
+    }
+  ]
+}

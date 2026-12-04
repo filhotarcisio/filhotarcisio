@@ -1,0 +1,56 @@
+
+{
+  "experiences": [
+    {
+      "company": "OMNI TOUS",
+      "role": "Data Engineer",
+      "employment_type": "Remote",
+      "period": {
+        "start": "2026-07",
+        "end": null
+      },
+      "responsibilities": [
+        "Developing data queries and transformations based on business requirements",
+        "Building and maintaining data loading jobs",
+        "Working with Databricks, PySpark and SQL",
+        "Supporting data integration and migration processes",
+        "Managing development tasks through Jira and Azure DevOps",
+        "Working with Git, CI/CD and collaborative development workflows"
+      ],
+      "technologies": [
+        "Databricks",
+        "PySpark",
+        "SQL",
+        "DBeaver",
+        "Git",
+        "Azure DevOps",
+        "Jira"
+      ]
+    },
+    {
+      "company": "Accenture",
+      "role": "Junior Data Analyst",
+      "period": {
+        "start": "2025-07",
+        "end": null
+      },
+      "responsibilities": [
+        "Developing data solutions within the SAP ecosystem",
+        "Working with SAP BW objects, transformations and process chains",
+        "Developing ABAP routines and BW queries",
+        "Working with data extraction and end-to-end data flows",
+        "Supporting SAP BW and SAP Datasphere projects",
+        "Working with SAP Analytics Cloud"
+      ],
+      "technologies": [
+        "SAP BW",
+        "SAP Datasphere",
+        "SAP Analytics Cloud",
+        "ABAP",
+        "SQL",
+        "ETL",
+        "Data Modeling"
+      ]
+    }
+  ]
+}

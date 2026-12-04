@@ -1,0 +1,27 @@
+{
+  "name": "Tarcísio Filho",
+  "role": "Data Engineer",
+  "specialization": "Data Engineering & Analytics",
+  "company": "OMNI TOUS",
+  "education": {
+    "institution": "CESAR School",
+    "program": "Data Engineering and Analytics"
+  },
+  "location": {
+    "city": "Recife",
+    "country": "Brazil"
+  },
+  "professional_interests": [
+    "Data Engineering",
+    "Data Analytics",
+    "Big Data",
+    "Cloud Computing",
+    "Artificial Intelligence"
+  ],
+  "currently_working_with": [
+    "Databricks",
+    "PySpark",
+    "SQL",
+    "Python"
+  ]
+}
