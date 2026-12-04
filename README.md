@@ -1,24 +1,98 @@
-<h1 align="left">Hi everyone 👋, I'm Tarcísio Marcos</h1>
-<br>
--🔥 Student of Web Development and a Tech Lover <br>
--💬 Let's talk about JavaScript, HTML, CSS <br><br>
+# Tarcísio Filho
 
+### Data Engineer | Data Analytics
 
-## 🛠  &nbsp;Tech Stack
-<div style="display: inline_block"><br>
-<img align="center" alt="Tarcio-HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-<img align="center" alt="Tarcio-CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-<img align="center" alt="Tarcio-Bootstrap" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"/>
-<img align="center" alt="Tarcio-JS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img align="center" alt="Tarcio-Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-<img align="center" alt="Tarcio-Selenium" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" />
-</div>
-<br><br>
+<p align="center">
+  <img src="./assets/avatar.png" width="180" alt="Tarcísio Filho avatar" />
+</p>
 
+<p align="center">
+  Building data solutions through engineering, analytics and technology.
+</p>
 
-## ✉ &nbsp;Contact
-<div>
-  <a href="https://www.linkedin.com/in/tarcísio-marcos-b97a6219b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"/></a>
-  <a href="https://www.instagram.com/tarcisio_m4rcos/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"/></a>
-  <a href="mailto:tarcisio.marcos.filho@outlook.com" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"/></a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tarcisiomarcos/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/filhotarcisio">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+## About me
+
+I'm a Data Engineer interested in building reliable data pipelines, transforming data into valuable insights and exploring modern data platforms.
+
+- Working with Databricks, PySpark and SQL
+- Background in the SAP Data Ecosystem
+- Interested in Big Data, Cloud Computing and Artificial Intelligence
+- Currently pursuing a specialization in Data Engineering and Analytics at CESAR School
+
+## Tech Stack
+
+**Data Engineering**
+`Databricks` `PySpark` `Python` `SQL` `Apache Spark`
+
+**SAP Data Ecosystem**
+`SAP BW` `SAP Datasphere` `SAP Analytics Cloud` `ABAP`
+
+**Cloud & Infrastructure**
+`AWS` `Azure` `Docker` `Terraform`
+
+**Data Transformation & Orchestration**
+`dbt` `Apache Airflow` `ETL` `Data Modeling`
+
+**Development & Collaboration**
+`Git` `Azure DevOps` `DBeaver` `Jira`
+
+## GitHub Analytics
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+</p>
+
+## Experience
+
+**Data Engineer — OMNI TOUS**  
+`Jun 2026 – Present`
+
+Working with data engineering solutions, data transformations, loading jobs and business-driven requirements using Databricks, PySpark and SQL.
+
+**Junior Data Analyst — Accenture**  
+`Jul 2025 – Jun 2026`
+
+Developed data solutions within the SAP ecosystem, working with SAP BW, transformations, process chains, ABAP routines, BW Queries and SAP Datasphere.
+
+## Education
+
+- **CESAR School** — Specialization in Data Engineering and Analytics *(In progress)*
+- **UNINASSAU** — Technology Degree in Systems Analysis and Development
+- **ETE Maximiano Accioly Campos** — Technical Education in Computer Networks
+
+## Projects
+
+### MilesTracker
+A planned data engineering and analytics project focused on collecting and comparing airline loyalty program data.
+
+`Python` `Selenium` `Pandas` `SQL`
+
+---
+
+## Personal API
+
+Explore the structured data behind this profile:
+
+- [General Information](./api/infos/general.json)
+- [Technology Stack](./api/infos/stack.json)
+- [Professional Experience](./api/infos/experience.json)
+- [Education](./api/infos/education.json)
+- [Projects](./api/infos/projects.json)
+- [API Index](./api/index.json)
+
+---
+
+<p align="center">
+  <sub>Always learning. Always building.</sub>
+</p>
